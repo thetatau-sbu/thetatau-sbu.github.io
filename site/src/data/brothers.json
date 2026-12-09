@@ -1828,5 +1828,85 @@
     "status": "active",
     "linkedin": "https://www.linkedin.com/in/vincentblendell/",
     "photo": "vincent-blendell.jpg"
+  },
+  {
+    "id": "jannatun-nabilah",
+    "name": "Jannatun Nabilah",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Chemical & Molecular Engineering",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/jannatun-nabilah-0a243a302/",
+    "photo": "jannatun-nabilah.jpg"
+  },
+  {
+    "id": "yen-quang",
+    "name": "Yen Quang",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Data Science",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/yen-quang/",
+    "photo": "yen-quang.jpg"
+  },
+  {
+    "id": "ben-liu",
+    "name": "Ben Liu",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Computer Science",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/bennnliu8067/",
+    "photo": "ben-liu.jpg"
+  },
+  {
+    "id": "rumman-khan",
+    "name": "Rumman Khan",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Computer Engineering / Applied Mathematics & Statistics",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/rumman-khan1/",
+    "photo": "rumman-khan.jpg"
+  },
+  {
+    "id": "landon-somerville",
+    "name": "Landon Somerville",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2028,
+    "major": "Engineering Science",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/landon-somerville/",
+    "photo": "landon-somerville.jpg"
+  },
+  {
+    "id": "preston-yeung",
+    "name": "Preston Yeung",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2028,
+    "major": "Mechanical Engineering",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/preston-yeung/",
+    "photo": "preston-yeung.jpg"
+  },
+  {
+    "id": "nico-caruso",
+    "name": "Nico Caruso",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Chemical & Molecular Engineering",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/nico-caruso-3bb496435/",
+    "photo": "nico-caruso.jpg"
+  },
+  {
+    "id": "miles-carmody",
+    "name": "Miles Carmody",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2029,
+    "major": "Mechanical Engineering",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/miles-carmody-1572ba38b/",
+    "photo": "miles-carmody.jpg"
   }
 ]

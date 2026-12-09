@@ -149,17 +149,19 @@ The current content was pulled from the chapter's Google Drive in October 2026:
 - **LinkedIn profile photos** — six brothers had not sent a headshot (Alex Mei, Aaron Chiang, Sumin Lee, Vicki Li, Vivek Mahey, Nazar Nemy), so in November 2026 the webmaster had their LinkedIn profile photos saved from his own signed-in LinkedIn. LinkedIn pictures are tight squares, so these cards are closer on the face than the rest, Vicki's most of all. Aaron's source is only 309 pixels and Vivek's is a dark, blurry photo, so those two are soft. Replace any of them when the brother sends a real headshot.
 - **E-board portraits** — the November 2026 e-board photoshoot in the library stacks, in letters jackets, supplied by the webmaster. They are cropped chest-up to 960×1200 so the jacket letters show. Sebastian Galofaro, Jessie Yang, Caden Autencio and Anthony Alters use theirs as their normal headshot (`<id>.jpg`), so it shows both in the e-board row and in their class. Bernadette Baroi's is `bernadette-baroi-eboard.jpg`, set as her role's **photo** in `eboard.json`, and her class card keeps her own headshot. Her source file is only 1153×1364, so that portrait is a little softer than the other four, which come from 4000×6000 camera files.
 
-**Still need a headshot:** nobody. As of November 2026 every brother on the roster has a photo, and every brother from Phi onward has a LinkedIn link.
+- **Delta Beta headshots and LinkedIn** — the eight Delta Beta brothers' headshots (a "DBs Headshots" folder) and LinkedIn links, supplied by the webmaster in December 2026 after the class crossed. Each photo is cropped to 4:5 and nothing is enlarged, so they range from 592×740 (Preston Yeung) to 960×1200. Landon Somerville's hair fills the whole width of his photo, so instead of trimming the sides, its plain white background was extended by 50 pixels at the top.
+
+**Still need a headshot:** nobody. As of December 2026 every brother on the roster has a photo, and every brother from Phi onward has a LinkedIn link.
 
 ## 4. Every semester checklist
 
-**New pledge class crosses** → add each new brother to `brothers.json` with their class name. The class list is `CLASSES` in `src/lib/data.ts`, and it currently ends at Gamma Beta:
+**New pledge class crosses** → add each new brother to `brothers.json` with their class name. The class list is `CLASSES` in `src/lib/data.ts`, and it currently ends at Delta Beta:
 
-> … Sigma, Tau, Upsilon, Phi, Chi, Psi, Gamma Beta
+> … Tau, Upsilon, Phi, Chi, Psi, Gamma Beta, Delta Beta
 
-The chapter picks each new class's name, so it isn't listed ahead of time: append the new name and its Greek letters to the end of `CLASSES` first (the last one was added as `['Gamma Beta', 'ΓΒ']`), then use that exact name as `pledgeClass`. The build stops if a `pledgeClass` isn't in the list.
+The chapter picks each new class's name, so it isn't listed ahead of time: append the new name and its Greek letters to the end of `CLASSES` first (the last one was added as `['Delta Beta', 'ΔΒ']`), then use that exact name as `pledgeClass`. The build stops if a `pledgeClass` isn't in the list.
 
-The Fall 2026 new member class initiates around **October 29, 2026**. Once they cross, append their class name to `CLASSES` and add each of them to `brothers.json`.
+The Fall 2026 class, Delta Beta, was added this way in December 2026.
 
 **After elections** → update `eboard.json`.
 

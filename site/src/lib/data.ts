@@ -18,6 +18,7 @@ export const CLASSES = [
   ['Kappa', 'Κ'], ['Lambda', 'Λ'], ['Mu', 'Μ'], ['Nu', 'Ν'], ['Xi', 'Ξ'],
   ['Omicron', 'Ο'], ['Pi', 'Π'], ['Rho', 'Ρ'], ['Sigma', 'Σ'], ['Tau', 'Τ'],
   ['Upsilon', 'Υ'], ['Phi', 'Φ'], ['Chi', 'Χ'], ['Psi', 'Ψ'], ['Gamma Beta', 'ΓΒ'],
+  ['Delta Beta', 'ΔΒ'],
 ] as const;
 
 export type Brother = {
