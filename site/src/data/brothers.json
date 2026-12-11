@@ -1870,16 +1870,6 @@
     "photo": "rumman-khan.jpg"
   },
   {
-    "id": "landon-somerville",
-    "name": "Landon Somerville",
-    "pledgeClass": "Delta Beta",
-    "gradYear": 2028,
-    "major": "Engineering Science",
-    "status": "active",
-    "linkedin": "https://www.linkedin.com/in/landon-somerville/",
-    "photo": "landon-somerville.jpg"
-  },
-  {
     "id": "preston-yeung",
     "name": "Preston Yeung",
     "pledgeClass": "Delta Beta",
@@ -1888,6 +1878,16 @@
     "status": "active",
     "linkedin": "https://www.linkedin.com/in/preston-yeung/",
     "photo": "preston-yeung.jpg"
+  },
+  {
+    "id": "landon-somerville",
+    "name": "Landon Somerville",
+    "pledgeClass": "Delta Beta",
+    "gradYear": 2028,
+    "major": "Engineering Science",
+    "status": "active",
+    "linkedin": "https://www.linkedin.com/in/landon-somerville/",
+    "photo": "landon-somerville.jpg"
   },
   {
     "id": "nico-caruso",
